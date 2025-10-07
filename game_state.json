@@ -1,0 +1,53 @@
+{
+  "topic": "Marvel",
+  "qa": [
+    {
+      "q": "Who is the billionaire genius that becomes Iron Man?",
+      "a": "Tony Stark"
+    },
+    {
+      "q": "What is the name of Thor’s hammer?",
+      "a": "Mjolnir"
+    },
+    {
+      "q": "Which superhero is known as the First Avenger?",
+      "a": "Captain America"
+    },
+    {
+      "q": "What metal is bonded to Wolverine's bones?",
+      "a": "Adamantium"
+    },
+    {
+      "q": "Who is the king of Wakanda?",
+      "a": "T’Challa"
+    },
+    {
+      "q": "What is the real name of the Black Widow?",
+      "a": "Natasha Romanoff"
+    },
+    {
+      "q": "What is the name of Spider-Man’s aunt?",
+      "a": "Aunt May"
+    },
+    {
+      "q": "Which Infinity Stone is hidden on Vormir?",
+      "a": "Soul Stone"
+    },
+    {
+      "q": "Who is the leader of the Guardians of the Galaxy?",
+      "a": "Star-Lord"
+    },
+    {
+      "q": "What is the Hulk’s real name?",
+      "a": "Bruce Banner"
+    }
+  ],
+  "idx": 4,
+  "scores": {
+    "1": 100,
+    "2": 0,
+    "3": 100,
+    "4": 100
+  },
+  "awaiting_continue": false
+}
